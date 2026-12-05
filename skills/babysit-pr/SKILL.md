@@ -84,7 +84,8 @@ If the repo has `.macroscope/check-run-agents/*.md`, read those rules before you
 reply to a Macroscope finding. Its findings cite them.
 
 CodeRabbit is advisory. Treat its findings like any other finding, but never
-wait for it and never hold a merge for it.
+wait for it and never hold a merge for it. Its "out of free reviews", rate
+limit, and "review skipped" notices need no action and no reply.
 
 If a review bot leaves feedback you believe is not worth addressing, reply with
 a written reason and resolve the comment. Use the `leaving-pr-comments` skill

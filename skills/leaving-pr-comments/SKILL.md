@@ -36,6 +36,14 @@ bots or reviewers, and written explanations used before resolving or
 dismissing feedback. Do not add it to PR descriptions, commit messages, or text
 the user explicitly asked to post verbatim without attribution.
 
+A proof comment is the exception: before and after evidence that a change
+works, posted so the user can check it at a glance. Leave the callout out and
+end the comment with one small line instead:
+
+```md
+<sub>🤖 <model> on behalf of <user></sub>
+```
+
 Write the comment itself in a direct style:
 
 - Lead with the conclusion.
