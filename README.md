@@ -10,7 +10,7 @@ skills/universal/     skills every agent gets (list in its README)
 
 ## Install
 
-Everything is linked, not copied, so edits here apply right away.
+Skills and the Claude instructions read straight from this checkout, so edits apply right away.
 
 - `~/.claude/CLAUDE.md` is one line, `@~/istack/corefiles/CLAUDE.md`, which
   Claude Code imports.
