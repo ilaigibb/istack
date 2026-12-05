@@ -4,7 +4,7 @@ ilai's global agent instructions and skills. Laid out like Theo's fleet repo
 and forked from [tstack](https://github.com/t3dotgg/tstack).
 
 ```
-corefiles/CLAUDE.md   global instructions -> ~/.claude/CLAUDE.md and ~/.gemini/GEMINI.md
+corefiles/CLAUDE.md   global instructions for Claude Code and Antigravity
 skills/universal/     skills every agent gets (list in its README)
 ```
 
@@ -12,7 +12,10 @@ skills/universal/     skills every agent gets (list in its README)
 
 Everything is linked, not copied, so edits here apply right away.
 
-- `~/.claude/CLAUDE.md` and `~/.gemini/GEMINI.md` are symlinks to `corefiles/CLAUDE.md`.
+- `~/.claude/CLAUDE.md` is one line, `@~/istack/corefiles/CLAUDE.md`, which
+  Claude Code imports.
+- `~/.gemini/GEMINI.md` is a copy of `corefiles/CLAUDE.md`. Copy it again after
+  editing. (A symlink would need Windows Developer Mode.)
 - Each `skills/universal/<name>` folder is linked into `~/.claude/skills/`.
 - Antigravity loads `skills/universal` through `~/.gemini/config/skills.json`
   (`{"entries": [{"path": "C:\\Users\\ilai\\istack\\skills\\universal"}]}`).
