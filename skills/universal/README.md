@@ -9,7 +9,7 @@ From [tstack](https://github.com/t3dotgg/tstack):
 | `full-send` | "full send" | Takes a change to a merged PR with nobody watching: proves it, reviews it, files it, babysits it, merges it. |
 | `full-stop` | "full stop" | Same as `full-send`, but stops when the PR is ready for you to merge. |
 | `council` | "council" | Gets review from models of different providers, and loops until they agree. |
-| `sol-loop` | "sol loop" | Reviews a change with GPT Sol in a loop until both agents agree. |
+| `review-loop` | "review loop" | Reviews a change with Gemini 4 Neon in a loop, 3 rounds by default. Was `sol-loop`. |
 | `file-pr` | "file a PR" | Files a short PR that leads with the problem, not an inventory of changes. |
 | `takeover` | "take over" | Finishes someone else's PR, branch, or agent thread, and keeps their credit. |
 | `babysit-pr` | "babysit" | Watches a PR through CI and review bots, and fixes the real findings. |
@@ -17,7 +17,8 @@ From [tstack](https://github.com/t3dotgg/tstack):
 | `catch-up` | "catch up" | Gets you back into an old thread and summarizes where it stands. |
 | `leaving-pr-comments` | (automatic) | Formats comments that an agent posts on your behalf. |
 
-Changed from tstack: `full-send` asks `council` instead of `sol-loop`, `babysit-pr`
+Changed from tstack: `sol-loop` became `review-loop` (Gemini Neon instead of Sol),
+`council` is Opus and Gemini with a 3 round cap, `babysit-pr`
 ignores CodeRabbit's quota notices, and proof comments end with a small
 attribution line.
 
